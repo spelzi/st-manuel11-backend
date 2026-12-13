@@ -65,8 +65,8 @@ Send a contact form submission.
 
 ##Request body (JSON):
 ```{
-  "from_name": "John Doe",
-  "from_email": "johndoe@example.com",
+  "from_name": "emma",
+  "from_email": "emma@example.com",
   "message": "Hello, I am interested in your services!"
 }
 ````
